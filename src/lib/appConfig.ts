@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "96",
+  APP_SLUG: "dreamlog",
+  APP_NAME: "DreamLog Offline Journal",
+  APP_SHORT_NAME: "DreamLog",
+  APP_TAGLINE: "Capture morning dreams offline, track recurring symbols and lucidity streaks, and export private backups.",
+  CATEGORY: "lifestyle",
+  DEFAULT_THEME: "midnight-indigo" as Theme,
 };

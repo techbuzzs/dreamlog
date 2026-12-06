@@ -1,0 +1,21 @@
+{
+  "id": "96",
+  "slug": "dreamlog",
+  "name": "DreamLog Offline Journal",
+  "tagline": "Capture morning dreams offline, track recurring symbols and lucidity streaks, and export private backups.",
+  "category": "lifestyle",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://dreamlog.004044.xyz",
+  "secondaryUrl": "https://dreamlog.004044.xyz",
+  "related": [
+    "93",
+    "97",
+    "52"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
